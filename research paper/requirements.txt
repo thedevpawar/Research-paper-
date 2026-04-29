@@ -1,0 +1,11 @@
+# ML Training Dependencies for Thermal Comfort Prediction
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Model serialization
+joblib>=1.2.0
